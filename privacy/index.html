@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · SaveVault</title>
+  <meta name="description" content="How SaveVault handles your library, Encrypted Folder, iCloud, purchases and feedback.">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="canonical" href="https://jacklv-coder.github.io/savevault-site/privacy/">
+  <link rel="alternate" hreflang="en" href="https://jacklv-coder.github.io/savevault-site/privacy/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://jacklv-coder.github.io/savevault-site/zh/privacy/">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header>
+    <nav aria-label="Main navigation">
+      <a class="brand" href="../">SaveVault</a>
+      <div class="nav-links">
+      <a href="../">Home</a>
+      <a href="../privacy/" aria-current="page">Privacy</a>
+      <a href="../support/">Support</a>
+      <a href="../zh/privacy/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="article">
+    <h1>Privacy Policy</h1>
+    <p class="muted">Effective <time datetime="2026-11-28">November 28, 2026</time></p>
+    <h2>Accounts and on-device storage</h2>
+    <p>SaveVault requires no SaveVault account. Your Library, including saved links, media, folders, tags and notes, is stored on your device. Encrypted Folder encrypts its files and index with a randomly generated key. A key derived from your PIN or passcode protects that key in the device’s Keychain.</p>
+    <p>If you enable the intrusion log, SaveVault records incorrect unlock attempts. If you also enable photos and grant camera access, it can include a front-camera photo. These records and photos are encrypted on the device and stay there.</p>
+    <h2>Saving and sharing</h2>
+    <p>When you save a link, SaveVault contacts the source site and its media servers to locate and retrieve the content. Those services receive the network information needed for the request, including your IP address, and handle it under their own privacy policies.</p>
+    <p>The iOS share extension places links, photos or videos you share with SaveVault in an on-device inbox for the main app. If you share media to Encrypted Folder, the extension encrypts it before staging it in that inbox. The Library widget reads a local count of visible Library items. Hidden folders and Encrypted Folder are excluded from that count.</p>
+    <h2>Optional iCloud sync and backups</h2>
+    <p>If you enable Library iCloud sync, Library records, including hidden folders, go to SaveVault’s private CloudKit database in your iCloud account. You can separately choose whether to sync original photo and video files. Synced items are available on devices using the same Apple Account.</p>
+    <p>Encrypted Folder has a separate optional iCloud backup. SaveVault encrypts the backup before uploading it to your private CloudKit database. You need the recovery code to restore it. The developer’s feedback service does not receive your Library, Encrypted Folder, or backups.</p>
+    <h2>Purchases</h2>
+    <p>Apple processes subscriptions and purchases through StoreKit. SaveVault uses verified transaction information to enable and restore purchases. Your payment details are handled by Apple.</p>
+    <h2>Feedback and usage counts</h2>
+    <p>In versions connected to the feedback service, SaveVault sends the text you submit and any optional contact information you enter. It uses this information to manage your conversation and reply to you. The service stores message and conversation timestamps and read status. It does not automatically attach media, links, or diagnostic reports.</p>
+    <p>SaveVault creates a random device identifier and secret for the feedback service and keeps them in this device’s Keychain. The service receives them over HTTPS at registration, stores a hash of the secret, and uses the credential to authenticate later requests. The credential is specific to SaveVault. The service uses a keyed hash of IP addresses to limit abusive requests. This version of SaveVault does not send anonymous usage counts.</p>
+    <h2>Deleting your data</h2>
+    <p>You can remove Library items and permanently clear them from Recently Deleted. You can delete individual Encrypted Folder items or erase the folder and its keys. You can also clear the intrusion log and delete the encrypted iCloud backup from its settings. Delete separately exported copies wherever you saved them. If you use Library sync, sync deletions before turning it off or removing the app.</p>
+    <p>In Feedback, choose <strong>Delete feedback data</strong> to remove this device’s conversations and any associated usage counts from the service. The service disables the old credential and retains that registration to prevent reuse. After the service confirms deletion, SaveVault clears its local feedback data and credential. To delete server feedback, use this control before removing the app.</p>
+    <h2>Contact</h2>
+    <p>Open <strong>Settings → Feedback</strong> in SaveVault to contact the developer about privacy or data deletion. You can also visit the <a href="../support/">support page</a> for help finding these controls.</p>
+  </main>
+  <footer>
+    <p>© 2026 SaveVault</p>
+  </footer>
+</body>
+</html>
